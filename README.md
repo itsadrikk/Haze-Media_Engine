@@ -81,7 +81,6 @@ Contributions are welcome. Open an issue to discuss a change, or fork the reposi
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](./LICENSE) for details.
-
 ## Learn More
 
 - [Next.js Documentation](https://nextjs.org/docs)
